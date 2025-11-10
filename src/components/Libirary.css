@@ -1,0 +1,170 @@
+/* Global */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+body {
+  background: #f4f7fb;
+}
+
+/* Card Form */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  border: none;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+form label {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.form-control {
+  border-radius: 8px !important;
+  padding: 8px 12px;
+}
+
+/* Buttons */
+button {
+  border-radius: 6px !important;
+}
+
+/* Table */
+table {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table-dark th {
+  background: #163887 !important;
+}
+
+td,
+th {
+  vertical-align: middle;
+}
+
+/* Pagination */
+.pagination-controls button {
+  border-radius: 6px !important;
+}
+
+/* Search box */
+input[type="search"] {
+  border-radius: 8px !important;
+  padding: 10px;
+}
+
+/* ------- ✅ MEDIA QUERIES FOR RESPONSIVE DESIGN ------- */
+@media (max-width: 600px) {
+  .card {
+    padding: 15px;
+  }
+
+  h2,
+  h3 {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  form .mb-2 {
+    margin-bottom: 15px !important;
+  }
+
+  .form-control {
+    padding: 8px;
+    font-size: 14px;
+  }
+
+  table {
+    font-size: 12px;
+  }
+
+  table img,
+  table video {
+    width: 60px !important;
+    height: 60px !important;
+  }
+
+  .btn-group {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .btn-group .btn {
+    width: 100%;
+  }
+}
+
+/* ✅ Pagination Section — only page numbers (1, 2, 3...) */
+.pagination-container {
+  display: flex;
+  justify-content: flex-end; /* right aligned */
+  margin-top: 10px;
+  margin-right: 15px;
+  gap: 6px;
+  position: relative;
+  bottom: 0;
+}
+
+.pagination-btn {
+  padding: 4px 10px;
+  font-size: 13px;
+  border: 1px solid #0d6efd;
+  background-color: #fff;
+  color: #0d6efd;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.pagination-btn.active {
+  background-color: #0d6efd;
+  color: #fff;
+  font-weight: 600;
+}
+
+.pagination-btn:hover {
+  background-color: #0b5ed7;
+  color: white;
+}
+.pagination-icons {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+  margin-right: 20px;
+}
+
+.page-icon {
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.page-icon:hover {
+  transform: scale(1.05);
+  opacity: 1;
+}
+
+.page-icon.active {
+  border: 2px solid #0d6efd;
+  border-radius: 5px;
+  opacity: 1;
+}
+.search-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 15px;
+}
+.search-container input {
+  width: 260px;
+}
